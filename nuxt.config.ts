@@ -19,6 +19,7 @@ export default defineNuxtConfig({
     // 서버 사이드 전용 (클라이언트에 노출되지 않음)
     naverClientId: process.env.NAVER_CLIENT_ID,
     naverClientSecret: process.env.NAVER_CLIENT_SECRET,
+    kakaoRestApiKey: process.env.KAKAO_REST_API_KEY,
     tossSecretKey: process.env.TOSS_SECRET_KEY,
     tossWebhookSecret: process.env.TOSS_WEBHOOK_SECRET,
     cronSecret: process.env.CRON_SECRET,
